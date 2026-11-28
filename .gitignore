@@ -1,0 +1,5 @@
+# Local-only files (not part of the website)
+/*.webp
+/*.jpg
+/*.png
+mizan.html
