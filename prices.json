@@ -1,8 +1,8 @@
 {
   "latest": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "spotUSD": 3654,
-    "source": "goldapi.io 2026-11-28T14:52:32.270Z"
+    "source": "goldapi.io 2026-11-29T07:18:18.368Z"
   },
   "history": {
     "months": {
@@ -28,10 +28,10 @@
       "2026-08": 4090,
       "2026-09": 4396,
       "2026-10": 4202,
-      "2026-11": 3720
+      "2026-11": 3717
     },
     "peakUSD": 5595,
     "peakDate": "2026-01-29",
-    "daysInCurrentMonth": 20
+    "daysInCurrentMonth": 21
   }
 }
